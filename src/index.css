@@ -22,7 +22,7 @@ button{cursor:pointer}
 .light{position:absolute;width:1.6%;aspect-ratio:1.5;border-radius:50%;background:currentColor;box-shadow:0 0 12px 4px currentColor;rotate:35deg;pointer-events:none}
 .caps{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .item{position:absolute;left:var(--x);top:var(--y);translate:-50% 0}
-.toy{height:var(--h);min-height:44px;width:max(44px,10%)}
+.toy{position:relative;height:var(--h);min-height:44px;width:max(44px,10%)}
 .secret{height:var(--h);min-height:44px;width:max(44px,7%)}
 .hang{display:block;height:100%;transform:rotate(var(--t))}
 .hang img,.secret img{width:100%;height:100%;object-fit:contain}
