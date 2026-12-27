@@ -26,7 +26,17 @@ export default function GarlandFlag({ card, style, read, onFlip, answer, onAnswe
                   <Close onClick={() => setOpen(false)} />
                   {card.type === 'quiz'
                     ? <Quiz card={card} answer={answer} onAnswer={(i) => onAnswer(card.id, i)} />
-                    : <><h2>{card.title}</h2><p>{card.body}</p></>}
+                    : <>
+                        <h2>{card.title}</h2>
+                        {card.items
+                          ? card.items.map((line, i) => (
+                              <div key={i} className="flag-line">
+                                <span className="flag-cross">❌</span>
+                                <span className="flag-text">{line}</span>
+                              </div>
+                            ))
+                          : <p>{card.body}</p>}
+                      </>}
                 </div>
               </div>
             </div>
