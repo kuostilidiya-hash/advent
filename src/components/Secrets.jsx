@@ -33,7 +33,7 @@ export default function CodeForm({ onCode }) {
     <section className="codeform text-center text-white text-sm my-6" aria-label="Код для секретки">
       <div className="code-instruction">
         <span className="code-instruction-icon" aria-hidden="true">!</span>
-        <p>Кликай по игрушкам — открой окошки по датам.<br />Введи код из подсказки, чтобы открыть секретку.</p>
+        <p>Кликай по игрушкам — открой окошки по датам.<br />Введи код из подсказки, чтобы открыть второй бонус.</p>
       </div>
       <form onSubmit={submit} className="flex justify-center gap-4">
         <input className="code" value={value} onChange={(e) => setValue(e.target.value)} aria-label="Код для секретки" placeholder="Код" />
