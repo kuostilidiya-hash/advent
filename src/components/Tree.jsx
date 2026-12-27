@@ -34,15 +34,6 @@ const FLAGS = { // [центр x, верх, ширина, наклон]
 };
 const LIGHTS = '1112,545,b 1137,695,y 940,732,g 1252,737,r 1310,798,b 1297,913,g 893,1033,r 1095,1020,y 765,1100,y 1165,1147,g 1385,1180,r 828,1305,r 1045,1288,y 1222,1280,b 1395,1378,g';
 const COLORS = { r: '#ff0004', g: '#00ff15', b: '#0400ff', y: '#fff200' };
-const snowPositions = [
-  { desktop: [990, 700], mobile: [150, 420], scale: 0.9 },
-  { desktop: [1220, 805], mobile: [292, 475], scale: 1.1 },
-  { desktop: [930, 930], mobile: [106, 530], scale: 0.7 },
-  { desktop: [1260, 990], mobile: [250, 575], scale: 1.2 },
-  { desktop: [850, 1120], mobile: [94, 675], scale: 0.8 },
-  { desktop: [1160, 1190], mobile: [300, 735], scale: 1 },
-  { desktop: [1040, 1320], mobile: [198, 780], scale: 0.65 },
-];
 
 function Toy({ d, locked, pulse, onOpen }) {
   const [shake, setShake] = useState(false);
@@ -74,12 +65,6 @@ export default function Tree({ sceneRef, unlocked, onOpen, pulse, flipped, onFli
         <svg className="strings" viewBox="462 260 1320 1380" aria-hidden="true">
           <path d="M952 698Q1060 825 1300 806M860 1047Q950 1062 1100 1048T1373 935M868 1218Q1010 1350 1210 1330T1412 1278" />
         </svg>
-        {snowPositions.map((position, index) => (
-          <img key={index} className="snow-patch" src="assets/snow-patch.png" alt=""
-            style={{ '--sx': px(position.desktop[0]), '--sy': py(position.desktop[1]),
-              '--msx': mx(position.mobile[0]), '--msy': my(position.mobile[1]),
-              '--scale': position.scale }} />
-        ))}
         {LIGHTS.split(' ').map((s) => {
           const [x, y, c] = s.split(',');
           return <i key={s} className="light" style={{ left: px(+x), top: py(+y), color: COLORS[c] }} />;
