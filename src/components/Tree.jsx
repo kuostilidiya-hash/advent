@@ -75,7 +75,7 @@ export default function Tree({ sceneRef, unlocked, onOpen, pulse, flipped, onFli
           <path d="M952 698Q1060 825 1300 806M860 1047Q950 1062 1100 1048T1373 935M868 1218Q1010 1350 1210 1330T1412 1278" />
         </svg>
         {snowPositions.map((position, index) => (
-          <img key={index} className="snow-patch" src="/assets/snow-patch.png" alt=""
+          <img key={index} className="snow-patch" src="assets/snow-patch.png" alt=""
             style={{ '--sx': px(position.desktop[0]), '--sy': py(position.desktop[1]),
               '--msx': mx(position.mobile[0]), '--msy': my(position.mobile[1]),
               '--scale': position.scale }} />
