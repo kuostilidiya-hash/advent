@@ -5,7 +5,7 @@ import CodeForm, { SecretToys } from './components/Secrets.jsx';
 import FinalBanner from './components/FinalBanner.jsx';
 import { adventDays } from './data/advent.js';
 
-const DEV_MODE = true; // перед деплоем: false
+const DEV_MODE = false;
 const PREVIEW = new URLSearchParams(window.location.search).get('preview') === 'all';
 const day = (d) => new Date(`${d}T00:00:00`);
 const isUnlocked = (date) => DEV_MODE || PREVIEW || day(date) <= new Date();
