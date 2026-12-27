@@ -36,13 +36,39 @@ export function Quiz({ card, answer, onAnswer }) {
 
 export default function Modal({ card, onClose, children }) {
   const links = card.links ?? (card.videoUrl ? [{ label: 'Видео', url: card.videoUrl }] : []);
+  const isSecret2 = card.id === 'secret2';
+  const trackListStyle = {
+    fontFamily: 'Inter, sans-serif',
+    fontSize: '14px',
+    lineHeight: 1.5,
+    listStyle: 'none',
+    margin: '0 0 12px',
+    padding: 0,
+  };
   return (
     <Shell onClose={onClose}>
       <div className="modal">
         <div className="inner">
           <Close onClick={onClose} />
           {card.title && <h2>{card.title}</h2>}
-          <p>{card.body}</p>
+          {isSecret2 ? (
+            <div style={{ maxHeight: '60vh', overflowY: 'auto', clear: 'both' }}>
+              <p>{card.body}</p>
+              <h3>🌍 Мировые</h3>
+              <ul style={trackListStyle}>
+                {card.tracks.world.map((track) => <li key={track}>{track}</li>)}
+              </ul>
+              <h3>🇷🇺 Русские</h3>
+              <ul style={trackListStyle}>
+                {card.tracks.ru.map((track) => <li key={track}>{track}</li>)}
+              </ul>
+            </div>
+          ) : (
+            <>
+              <p>{card.body}</p>
+              {card.hint && <p style={{ marginTop: '16px', fontSize: '13px', fontStyle: 'italic' }}>{card.hint}</p>}
+            </>
+          )}
           {links.map((l) => <a key={l.url} className="link" href={l.url} target="_blank" rel="noopener">{l.label}</a>)}
           {children}
         </div>
