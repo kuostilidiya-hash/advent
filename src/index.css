@@ -13,7 +13,7 @@ button{cursor:pointer}
 .ghost{color:#fff;border:1px solid rgba(255,255,255,.6);border-radius:8px;padding:0 12px;min-height:44px;font-size:14px}
 .ghost.dark{color:#222;border-color:#999}
 .code{border-radius:8px;padding:0 12px;width:130px;color:#222;background:var(--cream);min-height:44px}
-.code-instruction{display:flex;align-items:flex-start;gap:10px;margin:0 auto 16px;max-width:340px}
+.code-instruction{display:flex;align-items:flex-start;gap:10px;margin:0 auto 16px;max-width:380px}
 .code-instruction-icon{box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex:0 0 18px;width:18px;height:18px;border:1.5px solid #fff;border-radius:50%;color:#fff;font-family:Inter,sans-serif;font-size:12px;line-height:1}
 .code-instruction p{margin:0;color:rgba(255,255,255,.85);font-family:Inter,sans-serif;font-size:13px;line-height:1.4;text-align:left}
 
