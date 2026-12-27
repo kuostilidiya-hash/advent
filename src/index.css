@@ -20,8 +20,8 @@ button{cursor:pointer}
 .star{position:absolute;width:72%;max-width:none;left:13.9%;top:-15.4%;z-index:-1;pointer-events:none}
 .strings{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:3;pointer-events:none}
 .light{position:absolute;width:1.6%;aspect-ratio:1.5;border-radius:50%;background:currentColor;box-shadow:0 0 12px 4px currentColor;rotate:35deg;pointer-events:none}
-.caps{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.item{position:absolute;left:var(--x);top:var(--y);translate:-50% 0}
+.snow-patch{position:absolute;left:var(--sx);top:var(--sy);width:5%;height:auto;z-index:1;pointer-events:none;transform:translate(-50%,0) scale(var(--scale));transform-origin:center}
+.item{position:absolute;left:var(--x);top:var(--y);z-index:2;translate:-50% 0}
 .toy{height:var(--h);min-height:44px;width:max(44px,10%)}
 .secret{height:var(--h);min-height:44px;width:max(44px,7%)}
 .hang{display:block;height:100%;transform:rotate(var(--t))}
@@ -55,6 +55,7 @@ button{cursor:pointer}
   .scene{width:126vw;margin:40px 0 0 calc(50% - 63vw)}
   .star{width:122%;left:-11%;top:-36.8%}
   .item{left:var(--mx);top:var(--my)}
+  .snow-patch{left:var(--msx);top:var(--msy);width:5%}
   .toy,.secret{height:var(--mh)}
   .flag{width:var(--mw)}
   .flag .pennant{rotate:var(--mr)}
